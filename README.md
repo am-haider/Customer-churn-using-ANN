@@ -67,9 +67,9 @@ pip install -r requirements.txt
 jupyter notebook Main.ipynb
 ```
 
-Run the cells top to bottom. Note: the notebook currently reads the dataset
-from a local Windows path — point the `Dataset` variable at
-`WA_Fn-UseC_-Telco-Customer-Churn.csv` in this repo before running.
+Run the cells top to bottom. The notebook loads
+`WA_Fn-UseC_-Telco-Customer-Churn.csv` from this repo, so no path changes
+are needed.
 
 ## Files
 
