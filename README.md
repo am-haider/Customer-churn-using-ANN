@@ -56,7 +56,11 @@ As reported by `model.evaluate` in `Main.ipynb`:
 | Test accuracy | 81.73% |
 
 Validation accuracy during training held around 79.7–80.6%, so the model
-generalises about as well as it fits. The network is small and the classes
+generalises about as well as it fits. Note that `model.evaluate` in the
+notebook runs on the full encoded dataset rather than a separate held-out
+test split, so the figures above are indicative; a proper held-out split
+would give a cleaner estimate of performance on unseen customers.
+The network is small and the classes
 are imbalanced (about 27% churn), so precision/recall per class and class
 weighting are the natural next improvements.
 
